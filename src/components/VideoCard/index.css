@@ -1,0 +1,44 @@
+.video-card {
+  display: flex;
+  flex-direction: column;
+  margin-right: 12px;
+  margin-bottom: 30px;
+  width: 340px;
+  box-sizing: content-box;
+}
+.video-thumbnail {
+  width: 100%;
+  margin-bottom: 12px;
+}
+.video-card-content {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 12px;
+}
+.video-card-views {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  width: 140px;
+}
+.ch-profile {
+  height: 40px;
+  margin-right: 12px;
+}
+.video-title {
+  margin: 0px;
+  font-size: 20px;
+  font-weight: 600;
+}
+.margin {
+  margin: 0px;
+}
+.v-link {
+  text-decoration: none;
+  color: black;
+}
+.vl-dark {
+  color: white;
+}

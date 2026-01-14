@@ -1,0 +1,51 @@
+.left-nav {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: flex-start;
+  height: 90vh;
+  width: 20vw;
+
+  background-color: #f4f4f4;
+}
+.contact-con {
+  display: flex;
+  flex-direction: row;
+  justify-content: flex-start;
+  margin: 0px;
+}
+.contact-logo {
+  height: 30px;
+  margin-right: 6px;
+}
+.link {
+  text-decoration: none;
+  color: black;
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+  height: 40px;
+}
+.left-list {
+  list-style-type: none;
+  padding: 0px;
+  width: 100%;
+}
+.l-item {
+  display: flex;
+  flex-direction: row;
+  justify-content: flex-start;
+  align-items: center;
+  padding-left: 20px;
+}
+.l-para {
+  margin-left: 12px;
+}
+.l-contact {
+  padding-left: 12px;
+}
+.ln-dark {
+  background-color: #212121;
+  color: white;
+}

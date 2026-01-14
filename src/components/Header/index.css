@@ -1,0 +1,62 @@
+.header {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+  padding-left: 40px;
+  padding-right: 40px;
+  height: 10vh;
+  background-color: #f4f4f4;
+}
+.nav-logo {
+  height: 30px;
+}
+.head-btn {
+  border-width: 0px;
+  padding: 0px;
+  background-color: transparent;
+}
+.profile {
+  height: 30px;
+}
+.head-list {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+  width: 220px;
+  list-style-type: none;
+}
+.out-btn {
+  width: 70px;
+  background-color: transparent;
+  border: 2px solid #3b82f6;
+  height: 26px;
+  color: #3b82f6;
+  border-radius: 6px;
+}
+.header-dark {
+  background-color: #212121;
+}
+.pop {
+  background-color: #262525;
+  padding: 24px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  border-radius: 8px;
+}
+.pop-p {
+  color: white;
+}
+.logoutbt {
+  border-radius: 6px;
+  margin-left: 5px;
+  margin-right: 5px;
+  color: red;
+  border-width: 0px;
+  height: 30px;
+  width: 120px;
+  font-weight: 600;
+}

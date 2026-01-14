@@ -1,0 +1,21 @@
+.save-card-list {
+  display: flex;
+  flex-direction: column;
+  width: 80vw;
+}
+.no-save {
+  height: 300px;
+}
+.no-save-con {
+  width: 80vw;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+.ns-head {
+  margin-bottom: 0px;
+}
+.ns-dark {
+  color: white;
+}

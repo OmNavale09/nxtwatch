@@ -1,0 +1,9 @@
+.game-card-list {
+  display: flex;
+  flex-direction: row;
+  justify-content: flex-start;
+  align-items: flex-start;
+  flex-wrap: wrap;
+  width: 80vw;
+  list-style-type: none;
+}

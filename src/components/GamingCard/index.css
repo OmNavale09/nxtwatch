@@ -1,0 +1,11 @@
+.game-thumbnail {
+  height: 300px;
+}
+.game-card {
+  margin-bottom: 24px;
+  margin-right: 24px;
+}
+.g-video-title {
+  margin: 0px;
+  font-size: 24px;
+}

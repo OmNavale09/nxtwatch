@@ -1,0 +1,19 @@
+.l-item {
+  display: flex;
+  flex-direction: row;
+  justify-content: flex-start;
+  align-items: center;
+  padding-left: 40px;
+}
+.l-para {
+  margin-left: 24px;
+}
+.l-dark {
+  color: white;
+}
+.active {
+  background-color: #e2e8f0;
+}
+.dactive {
+  background-color: #424242;
+}

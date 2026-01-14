@@ -1,0 +1,27 @@
+.video-card-list {
+  padding-left: 34px;
+}
+.t-heading {
+  padding-left: 34px;
+  background-color: #e2e8f0;
+  height: 100px;
+  display: flex;
+  flex-direction: row;
+  justify-content: flex-start;
+  align-items: center;
+}
+.t-result {
+  overflow-y: auto;
+  overflow-x: hidden;
+  width: 80vw;
+}
+.t-head {
+  margin: 0px;
+}
+.tr-dark {
+  background-color: #0f0f0f;
+}
+.th-dark {
+  background-color: #181818;
+  color: white;
+}

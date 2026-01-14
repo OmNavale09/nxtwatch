@@ -1,0 +1,58 @@
+.log-input {
+  height: 30px;
+  padding-left: 12px;
+  border-radius: 6px;
+  margin-bottom: 12px;
+  border: 2px solid #616e7c;
+  outline: none;
+}
+.show-pass {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+  width: 140px;
+  margin-bottom: 12px;
+}
+.log-button {
+  height: 34px;
+  background-color: #3b82f6;
+  border-radius: 6px;
+  border-width: 0px;
+  color: #ffffff;
+}
+.log-container {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+.login {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  height: 70vh;
+  width: 30vw;
+  box-shadow: 0px 10px 25px rgba(0, 0, 0, 0.15);
+  border-radius: 6px;
+}
+.log-form {
+  display: flex;
+  flex-direction: column;
+  width: 20vw;
+}
+.logo {
+  height: 44px;
+  margin-bottom: 60px;
+}
+.log-label {
+  margin-bottom: 6px;
+  font-size: 16px;
+}
+.error-msg {
+  color: red;
+  margin: 0px;
+  font-size: 14px;
+}
